@@ -1,20 +1,20 @@
 {
-  "name": "rasterstats",
-  "package": "rasterstats",
-  "version": "1.0.0",
-  "title": "مكتبة rasterstats — مكتبة rasterstats للغة APL للغة APL",
-  "description": "مكتبة rasterstats للغة APL. كلمات عربية للغة APL تلف حزمة rasterstats.",
-  "entry": "rasterstats_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rasterstats"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rasterstats"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rasterstats"
+ "name": "rasterstats",
+ "package": "rasterstats",
+ "version": "1.0.0",
+ "title": "مكتبة rasterstats للغة APL",
+ "description": "مكتبة rasterstats للغة APL. كلمات عربية للغة APL تلف حزمة rasterstats.",
+ "entry": "rasterstats_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rasterstats"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rasterstats"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rasterstats"
 }
