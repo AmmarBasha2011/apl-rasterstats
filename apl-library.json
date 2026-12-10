@@ -3,7 +3,7 @@
  "package": "rasterstats",
  "version": "1.0.0",
  "title": "مكتبة rasterstats للغة APL",
- "description": "مكتبة rasterstats للغة APL. كلمات عربية للغة APL تلف حزمة rasterstats.",
+ "description": "تلخيص بيانات الراستر حسب الأشكال بأسماء عربية: النقاط والإحصاءات.",
  "entry": "rasterstats_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
